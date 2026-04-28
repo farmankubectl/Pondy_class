@@ -6,7 +6,7 @@ RUN apt update && \
     apt install -y nginx && \
     apt clean
 
-COPY index.html /var/www/html/
+COPY * /var/www/html/
 
 EXPOSE 80
 
